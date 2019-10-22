@@ -1,4 +1,5 @@
 switch에서 str !!
+else 는 default 로 
 
 
 ```
