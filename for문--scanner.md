@@ -57,12 +57,12 @@ public class MainClass {
 //		
 //		System.out.println(sum);
 		
-		
+		//구구단 만들기 
 		Scanner scanner = new Scanner(System.in);
 		System.out.print("구구단으로 사용 할 숫자를 입력하세요  : ");
 		int inPut = scanner.nextInt();
 		
-		for( int i = 1; i<9; i++) {
+		for( int i = 1; i<=9; i++) {
 			System.out.println(inPut+"*"+i+"="+inPut*i);
 		}
 		
@@ -73,5 +73,6 @@ public class MainClass {
 
 
 }
+
 
 ```
