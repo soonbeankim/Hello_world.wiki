@@ -1,3 +1,6 @@
+switch에서 str !!
+
+
 ```
 
 package com.javalec.base;
@@ -72,3 +75,4 @@ public class MainClass {
 
 
 ```
+
