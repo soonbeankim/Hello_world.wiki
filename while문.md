@@ -99,3 +99,24 @@ public class MainClass {
 
 
 ```
+
+### factorial while문으로 계산하기
+
+```
+ System.out.print("Input your decimal no : ");
+      Scanner scanner = new Scanner(System.in);
+      
+      int inPut = scanner.nextInt();
+      int facT =1;
+      int i = 1;
+      
+      
+      while(i<=inPut) {
+    	  facT=facT*i;
+    	  i++;
+    	  
+      }
+      
+      System.out.println(inPut+"'s factorial value = "+ facT);
+
+```
