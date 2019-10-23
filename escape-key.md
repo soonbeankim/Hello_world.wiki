@@ -8,7 +8,7 @@ public class MainClass {
 		
 		
 //		for (int i = 1; i<=10; i++) {
-//			System.out.println(i+"\t");     <-------------ln아니고 print 로 와야함 
+//			System.out.println(i+"\t");     <-------ln아니고 print 로 와야함 
 //			if (i % 2 == 0) {
 //				System.out.println("\b");
 //			}
