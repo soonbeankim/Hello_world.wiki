@@ -104,6 +104,8 @@ public class MainClass {
 
 ### factorial while문으로 계산하기
 
+* https://javainterviewpoint.com/java-program-to-find-factorial/ 참고
+
 ```
  System.out.print("Input your decimal no : ");
       Scanner scanner = new Scanner(System.in);
