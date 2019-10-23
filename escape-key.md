@@ -100,7 +100,8 @@ Scanner scanner = new Scanner(System.in);
 		for(int dan= 2; dan<10; dan++) {
 		
 			System.out.println("\n");
-		for(int i = startNumber; i <= startNumber+2; i++) {       //나빼고 2개 더 하는거니까 startNum+2 
+		for(int i = startNumber; i <= startNumber+2; i++) {       
+//나빼고 2개 더 하는거니까 startNum+2 
 			
 			System.out.print(i +" X "+ dan + " = " +(i*dan)+"\t");
 			
