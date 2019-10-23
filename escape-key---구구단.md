@@ -123,7 +123,8 @@ Scanner scanner = new Scanner(System.in);
 		for(int dan= 2; dan<10; dan++) {
 		
 			System.out.println("\n");
-		for(int i = startNumber-1 ; i <= startNumber+1; i++) {       //나빼고 2개 더 하는거니까 startNum+2 
+		for(int i = startNumber-1 ; i <= startNumber+1; i++) {       
+//입력한 값 기준으로 -1,+1 
 			
 			if (i > 1 && i < 10) {   //<-----얘가 핵심 
 				
