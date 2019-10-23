@@ -59,3 +59,43 @@ public class MainClass {
 
 
 ```
+
+### google test 선생님버전
+
+```
+package com.javalec.base;
+
+import java.util.Scanner;
+
+public class MainClass {
+
+	public static void main(String[] args) {
+		int calcValue = 0; //몫
+		int remainder = 0; //나머지
+		int sum = 0; // 합
+		
+		Scanner scanner = new Scanner(System.in);
+		System.out.print("Enter an integer(0~9) : ");
+		int inPutValue = scanner.nextInt();
+		
+		//12345%10=5
+		//12345/10=1234
+		//1234%10=4
+		//1234/10=123
+		
+		calcValue = inPutValue;
+		
+		while(calcValue!=0) {
+			remainder=calcValue%10;
+			sum=sum+remainder;
+			calcValue = calcValue/10;
+			
+		}
+
+		System.out.println("Sum of digits : "+sum);
+	}
+
+}
+
+
+```
