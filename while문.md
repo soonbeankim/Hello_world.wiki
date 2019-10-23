@@ -29,6 +29,8 @@ public class MainClass {
 
 ### 구글테스트 입력한 숫자 개별 값 합하기
 
+* https://aristatait.tistory.com/54 참고
+
 ```
 package com.javalec.base;
 
