@@ -139,3 +139,92 @@ Scanner scanner = new Scanner(System.in);
 
 ```
 
+### 구구단 입력값에 따라 홀수단은 홀수값만, 짝수단은 짝수단만 출력하기(정렬이 바르지 않음)
+
+```
+package com.javalec.base;
+
+import java.util.Scanner;
+
+public class MainClass {
+
+	public static void main(String[] args) {
+		
+		
+//		for (int i = 1; i<=10; i++) {
+//			System.out.println(i+"\t"); <------ln떼야함!!!!!!
+//			if (i % 2 == 0) {
+//				System.out.println("\b");
+//			}
+//					
+//
+//		}
+		
+//		Scanner scanner = new Scanner(System.in);
+//		System.out.print("몇단을 출력할까요? : ");
+//		int startNumber = scanner.nextInt();
+//		
+//		for(int dan= 2; dan<10; dan++) {
+//		
+//			System.out.println("\n");
+//		for(int i = startNumber; i <= startNumber+2; i++) {       //나빼고 2개 더 하는거니까 startNum+2 
+//			
+//			System.out.print(i +" X "+ dan + " = " +(i*dan)+"\t");
+//			
+//			}
+//		
+//		
+//		}
+		
+		Scanner scanner = new Scanner(System.in);
+		System.out.print("몇단을 출력할까요? : ");
+		int startNumber = scanner.nextInt();
+		
+		for(int dan= 2; dan<10; dan++) {
+		
+			
+			System.out.println("\n");
+			
+		for(int i = startNumber-1 ; i <= startNumber+1; i++) {       //나빼고 2개 더 하는거니까 startNum+2 
+			
+			if (i > 1 && i < 10) {   //<-----얘가 핵심 
+		
+//				if (i%2==0) {
+//					for(int evenNum=2; evenNum<10; evenNum++) {
+//						
+//						System.out.print(i +" X "+ evenNum + " = " +(i*evenNum)+"\t");
+//
+//						}
+//					
+//						
+//					}else if (i%2!=0) {
+//						for (int oddNum=2; oddNum<10; oddNum++)
+//						System.out.print(i +" X "+ oddNum + " = " +(i*oddNum)+"\t");
+//				
+//				}
+				
+			
+				if(i%2==0&&dan%2==0) {
+					System.out.print(i +" X "+ dan + " = " +(i*dan)+"\t");
+					
+				} else if (i%2!=0&&dan%2!=0)  {
+					System.out.print("\t"+i +" X "+ dan + " = " +(i*dan)+"\t");
+					
+				}
+				
+				
+			}
+		
+		
+		}
+		
+		}
+		
+
+	}
+
+}
+
+
+```
+
