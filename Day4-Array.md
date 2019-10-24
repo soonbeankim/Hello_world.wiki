@@ -175,3 +175,39 @@ System.out.println("\t"+"남자 국가 대표 배구 선수 명단 ");
 		System.out.println("\t"+"신장평균 : "+sum1/height.length+"cm");
 
 ```
+
+### 배구선수 최종 
+* int no(순서번호) array준거를 그냥 i+1로 바꿈
+
+```
+System.out.println("\t"+"남자 국가 대표 배구 선수 명단 ");
+		
+		int sum = 0;
+		int i = 0; //<---array 쓰는 방법 말고!!!
+		//int [] no = {1,2,3,4,5,6,7,8,9,10,11,12,13,14}; //
+		
+		String[] name= {"황택의 ","나경복 ","정민수 ","이상욱 ","허수봉 ",
+				"곽승석 ","정지석 ","최민호 ","진성태 ","조재성 ",
+				"임동혁 ","곽명우 ","신영석 ", "김재휘 "};
+		
+		int [] height = {189,198,178,183,197,190,195,195,198,192,200,193,200,201};
+		int sum1 = 0;
+		
+		
+		for(i = 0; i<height.length; i++) {//<---height 배열값 모두 더해줘야지 
+			sum1= height[i]+sum1;
+		
+		}
+		System.out.println("\t"+"순서"+"\t"+"이름"+"\t"+"신장");
+		System.out.println("\t"+"---"+"\t"+"---"+"\t"+"---");
+		
+		for (i = 0; i<height.length; i++) {
+			System.out.println( "\t"+ String.format("%2d", (i+1))+"\t"+name[i]+"\t"+height[i]+"cm" );
+			
+		}
+		
+//		System.out.println("신장합계는 : "+sum1+"cm");
+		System.out.println("\t"+"-----------------------");
+		System.out.println("\t"+"신장평균 : "+sum1/height.length+"cm");
+
+```
