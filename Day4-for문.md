@@ -158,3 +158,33 @@ Scanner scanner = new Scanner(System.in);
 		}
 
 ```
+
+### 몇개의 숫자를 더할까요? 입력 받은 숫자 만큼 입력enter, 숫자 합 구하기
+
+```
+package com.javalec.base;
+
+import java.util.Scanner;
+
+public class MainClass {
+
+	public static void main(String[] args) {
+		Scanner scanner = new Scanner(System.in);
+		System.out.print("몇개의 숫자를 더할까요? : ");
+		int circle = scanner.nextInt();
+		
+		int sum=0;
+		
+		System.out.println(circle+" 개 의 숫자를 입력하세요 : ");
+		for(int i=0; i<circle; i++) { //<---이 안에서 입력받은 숫자 합계구하기 
+			int inPut = scanner.nextInt();
+			sum=inPut+sum;
+		}
+		
+		
+
+		
+		System.out.println("입력한 숫자의 합은 "+sum+"입니다 ");
+
+	}
+```
