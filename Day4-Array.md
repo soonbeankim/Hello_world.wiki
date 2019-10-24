@@ -103,3 +103,40 @@ public class MainClass {
 		
 
 ```
+
+* 위 문제에서 전화번호 추가
+
+```
+System.out.println("======================");
+		int sum = 0;
+		
+		String[] name= {"james","Cathy","Kenny","Martin","Crystal"};
+		int [] height=new int[name.length];
+		int [] number = new int [name.length];
+		
+		Scanner scanner = new Scanner(System.in);
+		
+		for(int i = 0; i<name.length; i++) {
+			System.out.print(name[i]+"번호를 입력하세요 : ");
+			number[i]=scanner.nextInt();
+			
+		}
+		
+		for (int i = 0; i<height.length; i++) {
+			System.out.print(name[i]+"의 신장을 입력하세요 : ");
+			height[i]=scanner.nextInt();
+			
+		}
+		
+		
+		for (int i = 0; i<name.length;i++) {
+			System.out.println(name[i]+" "+ number[i]+" " + height[i]+"cm");
+		}
+		
+		for(int i = 0; i<height.length; i++) {//<---height 배열값 모두 더해줘야지 
+			sum= height[i]+sum;
+		}
+		System.out.println("신장합계는 : "+sum);
+		System.out.println("신장평균 : "+sum/name.length); //<--- /height.length 로 하든, name.length로 하든 결과 동일 
+
+```
