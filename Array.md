@@ -70,3 +70,35 @@ public class MainClass {
 }
 
 ```
+
+
+### 키를 입력받아, 신장 합계와 평균 신장 구하기 (Array, For, Scanner) 
+
+```
+System.out.println("======================");
+		int sum = 0;
+		
+		String[] name= {"james","Cathy","Kenny","Martin","Crystal"};
+		int [] height=new int[name.length];
+		
+		Scanner scanner = new Scanner(System.in);
+		
+		for (int i = 0; i<height.length; i++) {
+			System.out.print(name[i]+"의 신장을 입력하세요 : ");
+			height[i]=scanner.nextInt();
+			
+		}
+		
+		
+		for (int i = 0; i<name.length;i++) {
+			System.out.println(name[i]+" "+height[i]);
+		}
+		
+		for(int i = 0; i<height.length; i++) {
+			sum= height[i]+sum;
+		}
+		System.out.println("신장합계는 : "+sum);
+		System.out.println("신장평균 : "+sum/height.length); //<--- /height.length 생각 칭찬해ㅐㅐ 
+		
+
+```
