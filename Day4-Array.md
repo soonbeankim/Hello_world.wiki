@@ -211,4 +211,6 @@ System.out.println("\t"+"남자 국가 대표 배구 선수 명단 ");
 		System.out.println("\t"+"-----------------------");
 		System.out.println("\t"+"신장평균 : "+(double)sum1/height.length+"cm"); //<---double주기!!!
 
+//System.out.println("\t"+"평균신장 : "+String.format("%15.2f", sum1/height.length)+"cm"); //<— 평균신장 위에 sum을 double로 주고, %15.2f로 소숫점 2자리 까지만!!
+
 ```
