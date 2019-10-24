@@ -1,0 +1,66 @@
+### Array 기본
+
+```
+package com.javalec.base;
+
+public class MainClass {
+	
+	/*
+	 
+	 배열(Array) 
+	 배열은 같은 자료형들 끼리 모아둔 하나의 집합 
+	 자바에서 하나의 배열은 하나의 객체로 인식
+	 변수는 하나의 data만을 가지고 있지만, 배열은 하나의 배열 변수에 여러개의 data를 가짐
+	 
+	 
+	 배열선언방법
+	 대괄호[]에 정수나 첨자(index)를 지정해서 배열을 선언
+	     ( 예-[5] [안에 데이터 5개 들어올 수 있다])
+	 new 연산자를 통해 메모리 할당을 받음
+	 배열의 첨자(index)는  배열요소의 갯수를 의미하며 첨자는 0부터 시작
+	     (예 : [10] --> [0]:10개의 데이터 중 0번의 데이터를 부른다)
+	 배열의 길이를 알아보려면 배열명 뒤에 .length 를 사용
+	 
+	 
+	 배열의 종류
+	 1차원 배열: []
+	 2차원 배열: [][]  
+	
+	 */
+	
+	public static void main(String[] args) {
+		
+//		String sun = "일요일 ";
+//		System.out.println(sun);
+		
+		String[] ddate =new String[7];
+		ddate[0]="Sun";
+		ddate[1]="Mon";
+		ddate[2]="Tue";
+		ddate[3]="Wed";
+		ddate[4]="Thr";
+		ddate[5]="Fri";
+		ddate[6]="Sat";
+		
+		for (int i=0; i<ddate.length; i++) { //<--- i <ddate.length에서 = 들어가면 에러 
+		System.out.println(ddate[i]);
+		
+		}
+		
+		System.out.println("배열의 갯수는 "+ddate.length);
+		
+		System.out.println("=========================");
+		
+		String [] ddate2 = {"Sun","Mon","Tue","Wed","Thr","Fri","Sat"}; //배열에 데이터 입력할 때 {} 이용 
+
+		for (int i=0; i<ddate2.length; i++) { //<--- i <ddate.length에서 = 들어가면 에러 
+			System.out.println(ddate2[i]);
+			
+			}
+	
+	
+	}
+
+}
+
+```
