@@ -178,6 +178,7 @@ System.out.println("\t"+"남자 국가 대표 배구 선수 명단 ");
 
 ### 배구선수 최종 
 * int no(순서번호) array준거를 그냥 i+1로 바꿈
+* 신장 평균은 double로 
 
 ```
 System.out.println("\t"+"남자 국가 대표 배구 선수 명단 ");
@@ -208,6 +209,6 @@ System.out.println("\t"+"남자 국가 대표 배구 선수 명단 ");
 		
 //		System.out.println("신장합계는 : "+sum1+"cm");
 		System.out.println("\t"+"-----------------------");
-		System.out.println("\t"+"신장평균 : "+sum1/height.length+"cm");
+		System.out.println("\t"+"신장평균 : "+(double)sum1/height.length+"cm"); //<---double주기!!!
 
 ```
