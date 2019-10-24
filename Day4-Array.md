@@ -294,7 +294,7 @@ Scanner scanner = new Scanner(System.in);
 	}	
 		
 		System.out.println("남자 국가 대표 축구 선수 명단");
-		System.out.println("순서\t이름\t신장");
+		System.out.println("순서\t이름\t신장"); //<---- 이렇게 쓸 수 있다니!!!! 
 		System.out.println("--\t--\t---");
 	for(int i = 0; i < play.length; i++) {
 		System.out.println(String.format("%2d", (i+1))+"\t"+play[i]+"\t"+height[i]+"cm");
@@ -304,6 +304,7 @@ Scanner scanner = new Scanner(System.in);
 	System.out.println("평균신장 : "+(heightSum / play.length)+" cm 이고,");
 
 		
+//최대 최소키 구하는 방법이 다름 신기함 
 	int tall = 0;
 	String big = " ";
 	int shot = 0;
