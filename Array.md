@@ -57,10 +57,16 @@ public class MainClass {
 			System.out.println(ddate2[i]);
 			
 			}
+		
+		int [] num1 = {1,3,5,7,9,11,13};
+		for(int i=0; i<num1.length; i++) {
+		System.out.println(num1[i]);
+		}
 	
+		for (int i = 0; i<num1.length;i++) 
+			System.out.println(ddate[i]+"==>"+num1[i]);
+		}
 	
-	}
-
 }
 
 ```
