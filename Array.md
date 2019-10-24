@@ -75,7 +75,7 @@ public class MainClass {
 ### 키를 입력받아, 신장 합계와 평균 신장 구하기 (Array, For, Scanner) 
 
 ```
-System.out.println("======================");
+		System.out.println("======================");
 		int sum = 0;
 		
 		String[] name= {"james","Cathy","Kenny","Martin","Crystal"};
@@ -94,11 +94,12 @@ System.out.println("======================");
 			System.out.println(name[i]+" "+height[i]);
 		}
 		
-		for(int i = 0; i<height.length; i++) {
+		for(int i = 0; i<height.length; i++) {  //<---height 배열값 모두 더해줘야지 
 			sum= height[i]+sum;
 		}
 		System.out.println("신장합계는 : "+sum);
-		System.out.println("신장평균 : "+sum/height.length); //<--- /height.length 생각 칭찬해ㅐㅐ 
+		System.out.println("신장평균 : "+sum/height.length);  //<--- /height.length 생각 칭찬해ㅐㅐ 
+		
 		
 
 ```
