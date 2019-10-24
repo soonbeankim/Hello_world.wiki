@@ -274,3 +274,70 @@ System.out.println("\t"+"남자 국가 대표 배구 선수 명단 ");
 		System.out.println("신장이 제일 큰 선수는 "+ name[min] +"이고 "+height[min] +" cm입니다 ");
 
 ```
+
+### 국가대표 다른팀원 코드
+
+
+```
+Scanner scanner = new Scanner(System.in);
+	
+	String[] play = {"조현우","김승규","구성윤","홍철","이재익","이용","박지수","김진수","김영권","김민재","김문환","권경원","황인범","정우영","이재성","이동경","이강인","손흥민",
+			"백승호","남태희","권창훈","황희찬","황의조","나상호","김신욱"};
+	
+	int[] height = {189,189,195,177,185,180,187,177,186,190,173,188,177,186,180,175,173,183,182,174,174,177,185,173,196};
+	
+	double heightSum = 0;
+	
+	
+	for(int i = 0; i < play.length; i++) {
+		heightSum = heightSum + height[i];
+	}	
+		
+		System.out.println("남자 국가 대표 축구 선수 명단");
+		System.out.println("순서\t이름\t신장");
+		System.out.println("--\t--\t---");
+	for(int i = 0; i < play.length; i++) {
+		System.out.println(String.format("%2d", (i+1))+"\t"+play[i]+"\t"+height[i]+"cm");
+	}
+	
+	System.out.println("-----------------------");
+	System.out.println("평균신장 : "+(heightSum / play.length)+" cm 이고,");
+
+		
+	int tall = 0;
+	String big = " ";
+	int shot = 0;
+	String small = " ";
+	
+	
+	
+	for(int i = 0; i < play.length; i++) {
+		if(tall < height[i]) {
+			tall = height[i];
+			big = play[i];
+			
+			}
+	
+			
+		}
+	
+		
+	for(int i =0; i <play.length; i++) {
+		if(tall > height[i]) {
+			shot = height[i];
+			small = play[i];
+		}
+		
+		
+	}
+	
+	System.out.println("신장이 제일 큰 선수는 "+big+"이고 "+tall+" cm입니다");
+	System.out.println("신장이 제일 작은 선수는 "+small+"이고 "+shot+" cm입니다");
+	
+
+	
+
+}
+}
+
+```
