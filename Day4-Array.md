@@ -214,3 +214,62 @@ System.out.println("\t"+"남자 국가 대표 배구 선수 명단 ");
 //System.out.println("\t"+"평균신장 : "+String.format("%15.2f", sum1/height.length)+"cm"); //<— 평균신장 위에 sum을 double로 주고, %15.2f로 소숫점 2자리 까지만!!
 
 ```
+
+### 최대키 최소키 구하기
+
+* https://coding-factory.tistory.com/254 배열 최소최대값 구하기 참고 
+*  min = height[i]라고 두지 말고, min=i, max=i로 두고 키 큰 선수 이름을 name[max]라고 넣기 
+
+
+
+```
+System.out.println("\t"+"남자 국가 대표 배구 선수 명단 ");
+		
+		//int sum = 0;
+		int i = 0; //<---array 쓰는 방법 말고!!!
+		//int [] no = {1,2,3,4,5,6,7,8,9,10,11,12,13,14}; //
+		
+		
+		
+		String[] name= {"황택의 ","나경복 ","정민수 ","이상욱 ","허수봉 ",
+				"곽승석 ","정지석 ","최민호 ","진성태 ","조재성 ",
+				"임동혁 ","곽명우 ","신영석 ", "김재휘 "};
+		
+		int [] height = {189,198,178,183,197,190,195,195,198,192,200,193,200,201};
+		
+		//최대 최소키 구하기 
+		int max = height[0];
+		int min = height[0];
+		for(i=0; i <height.length; i++) {
+			if(max<height[i]) {
+				max=i; //height[i]로 줬는데, 그러면 아래 이름에서 입력할때 불편함 
+			}
+			if(min>height[i]) {
+				min=i; //
+			}
+		}
+		
+				
+		int sum1 = 0;
+		
+		
+		for(i = 0; i<height.length; i++) {//<---height 배열값 모두 더해줘야지 
+			sum1= height[i]+sum1;
+		
+		}
+		System.out.println("\t"+"순서"+"\t"+"이름"+"\t"+"신장");
+		System.out.println("\t"+"---"+"\t"+"---"+"\t"+"---");
+		
+		for (i = 0; i<height.length; i++) {
+			System.out.println( "\t"+ String.format("%2d", (i+1))+"\t"+name[i]+"\t"+height[i]+"cm" );
+			//System.out.println("\t"+"평균신장 : "+String.format("%15.2f", sum1/height.length)+"cm"); //<— 신장평균 double!!!
+			
+		}
+		
+//		System.out.println("신장합계는 : "+sum1+"cm");
+		System.out.println("\t"+"-----------------------");
+		System.out.println("\t"+"평균신장 : "+(double)sum1/height.length+"cm"); //<-- 신장평균 double!!!
+		System.out.println("신장이 제일 큰 선수는 "+ name[max] +"이고 "+height[max] +" cm입니다 "); //위에서 max,min 변수를 i로만 둬서 이름과 키 [i]값에 max,min대입 
+		System.out.println("신장이 제일 큰 선수는 "+ name[min] +"이고 "+height[min] +" cm입니다 ");
+
+```
