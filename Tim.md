@@ -30,3 +30,33 @@ public class MainClass {
 
 }
 ```
+
+### for
+
+* sum=sum+i; 를 //sum+=i;로도 표시 가능 
+
+
+```
+public static void main (String[] args ) {
+	        	
+	        	int count = 0;
+	        	int sum = 0;
+	        	
+	        	for(int i=1; i<=1000; i++) {
+	        		
+	        		if(i%3==0&&i%5==0) {
+	        			sum=sum+i; //sum+=i;
+	        			count++;
+	        			System.out.println("Founder number = "+i );
+	        		}
+	        		
+	        		if(count == 5) {
+	        			break;
+	        		}
+	        	}
+	        	
+	        	System.out.println("sum = "+sum);
+	        	
+	        }
+
+```
