@@ -350,3 +350,21 @@ public class MainClass {
 
 
 ```
+
+
+### 숫자가 가운데 정렬로 올 수 있도록
+* String.format("%4d", englishInPut[k]) //%뒤에 숫자 대소 활용
+
+
+
+```
+System.out.println("\tKorean\t\tEnglsih\t\tMathmatics\tTotal\t\tAverage");
+		for (int k=0; k<name.length; k++) {
+			
+			System.out.println(name[k]+"\t"+String.format("%4d", koreanInPut[k])
+			+"\t\t"+String.format("%4d", englishInPut[k])
+			+"\t\t"+String.format("%6d", mathInPut[k])
+			+"\t\t"+String.format("%3d", (int)sum[k])
+			+"\t\t"+String.format("%6.2f", sum[k]/subject.length));
+
+```
