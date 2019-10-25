@@ -3,8 +3,10 @@
 * 2차배열로 
 
 * scanner로 입력받은 값을 array에 저장하는 방법!!
+```
 int [] koreanInPut = new int[name.length];
 koreanInPut[j]=scanner.nextInt();	//입력받은 값을 koreanInPut array에 저장!
+```
 
 
 ```
