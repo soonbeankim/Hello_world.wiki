@@ -100,3 +100,55 @@ public class Sum {
 	}
 }
 ```
+
+### sumEvenOdd 처음 설명
+```
+package com.javalec.base;
+
+public class SumEvenOdd {
+	//같은 패키지 안의 내용은 같이 쓸 수 있음 
+	
+//		//Fields :내가 필요한 변수 
+		int hap = 0;
+//		
+
+//		//Constructor :생성자 , 클라스 이름과 같게
+//		public SumEvenOdd() {
+//			// SumEvenOdd seo = new SumEvenOdd () 라고 써 줘야 다른데서 이걸 쓸 수 있음 
+//			// seo는 내가 사용할 변수 이름 
+//		}
+//			
+//		//Method : . 하면 뒤에 보이는 내용들 public 공개할것, private 비공개
+//		public int sumCalc(int i, int j) {
+//			int sum = 0;
+//			for(int ii = i; ii <= j; ii++) {
+//				sum+=ii; // sum = sum+ii 
+//			}
+//			int hap=sum;
+//			System.out.println(sum); 
+//			
+//		}
+//		
+		public String evenOdd() {
+			int k = hap%2;
+			String chk = "";
+		
+			if(k==0) {
+				chk = "짝수 ";
+		
+			}else {
+				chk = "홀수";
+				
+			}System.out.println(chk );
+			return chk; 
+		
+		
+	
+}
+	
+	
+
+}
+
+
+```
