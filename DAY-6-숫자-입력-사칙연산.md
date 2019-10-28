@@ -20,13 +20,13 @@ public class MainClass {
 		Result result = new Result();
 		result.resultP(num1, num2);
 		
-		Result resultM = new Result();
+		//Result resultM = new Result(); 생략해도 잘 돌아감 
 		result.resultM(num1, num2);
 		
-		Result resultMul = new Result();
+		//Result resultMul = new Result();
 		result.resultMul(num1, num2);
 		
-		Result resultD = new Result();
+		//Result resultD = new Result();
 		result.resultD(num1, num2);
 		
 		
@@ -36,6 +36,9 @@ public class MainClass {
 }
 
 ```
+
+
+
 
 ### 클래스
 
