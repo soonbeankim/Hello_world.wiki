@@ -17,7 +17,7 @@ public class MainClass {
 		System.out.print("두번째 숫자를 입력하세요 : ");
 		int num2 = scanner.nextInt();
 		
-		System.out.print("홀수 or 짝수 (1 or 2) : ");
+		System.out.print("짝수 or 홀수 (1 or 2) : ");
 		int evenOdd = scanner.nextInt();
 		
 		scanner.close(); //스캐너 안쓸거면 정리해줘야 메모리 낭비가 없음  
@@ -62,9 +62,9 @@ public class IntSum {
 		public int fromToStepIntSum (int i, int j, int k) {
 			int resultSum = 0;
 			for (int a= i; a<=j; a++) {
-				if(k==1&&a%2!=0) {
+				if(k==1&&a%2==0) {
 					resultSum=resultSum+a;
-				}else if (k==2&&a%2==0) {
+				}else if (k==2&&a%2!=0) {
 					resultSum=resultSum+a;
 				}
 				
