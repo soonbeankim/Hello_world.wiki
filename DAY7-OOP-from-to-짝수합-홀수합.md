@@ -42,7 +42,10 @@ public class MainClass {
 
 ```
 package com.javalec.base;
-
+/*
+ * fromToEvenOddIntSum
+ * :from,to,짝수 또는 홀수를 입력받아 합계구하기 
+ */
 public class IntSum {
 
 	//Field IntSum에서 필요한 변수 
@@ -69,15 +72,60 @@ public class IntSum {
 			}
 			return resultSum;
 		}
+
 		
+		//teacher's 1
+		
+		public int fromToEvenOddIntSum (int i, int j, int k) {
+			int resultSum = 0;
+			int startNum=0;
+			if(k==1) { //k가 1이면 짝수의 합계 구하기 
+				if (i%2==0) {
+					startNum = i;
+				}else {
+					startNum=i+1;
+				}
+			}else { //홀수의 합계 구하기 
+				if(i%2==0) {
+					startNum=i+1;
+				}else {
+					startNum = i;
+				}
+			}
 			
+			for (int a = startNum; a<=j; a=a+2) {
+				resultSum = resultSum+a;
+			}
+			return resultSum;
+		}
+		
+		
+		//teacher's 2  if문이 적어서 위 코드보다 훨씬 좋음  
+		
+		
+		public int fromToEvenOddIntSum1 (int i, int j, int k) {
+			int resultSum = 0;
+			int evenTot=0;
+			int oddTot=0;
 			
-			
-			
-			
-			
-			
-	
+		for(int a = i; a<=j; a++) {
+			if(a%2==0) {
+				evenTot = evenTot+a;
+				
+			}else {
+				oddTot=oddTot+a;
+			}
+		}
+		if (k==1) {
+			return evenTot;
+		}else {
+			return oddTot;
+		}
+		
+		}
+		
+		
+		
 }
 
 ```
