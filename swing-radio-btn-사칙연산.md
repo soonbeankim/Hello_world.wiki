@@ -1,3 +1,13 @@
+### 소수점2자리만!!
+굳이 더블투스트링 할 필요 없이 바로 스트링 포맷으로!
+
+```
+tfResult.setText(String.format("%7.2f", divNum)); 
+```
+
+
+
+
 ```
 package com.javalec.base;
 
