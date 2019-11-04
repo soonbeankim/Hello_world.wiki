@@ -1,3 +1,10 @@
+### div 소숫점 2자리
+
+```
+tfResult.setText(String.format("%7.2f", divNum)); 
+				//스트링포맷이 스트링이니까 굳이 더블투스트링 안해도 ok
+```
+
 ```
 package com.javalec.base;
 
