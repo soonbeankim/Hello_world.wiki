@@ -1,3 +1,65 @@
+### 데이터 이름~관계 입력받아 저장하기
+```
+	PreparedStatement ps = null;
+		try {
+			Class.forName("com.mysql.cj.jdbc.Driver");
+			Connection conn_mysql = DriverManager.getConnection(url_mysql, id_mysql, pw_mysql);
+			Statement stmt_mysql = conn_mysql.createStatement();
+			
+			String A = "insert into userinfo(name,telno,address,email,relation) ";
+			String B = "values(?,?,?,?,?)"; //---쪼 위에 prepared Statement가 해결해줄것
+			
+			ps=conn_mysql.prepareStatement(A+B);
+			ps.setString(1,tfName.getText().trim());
+			ps.setString(2,tfTel.getText().trim());
+		PreparedStatement ps = null;
+		try {
+			Class.forName("com.mysql.cj.jdbc.Driver");
+			Connection conn_mysql = DriverManager.getConnection(url_mysql, id_mysql, pw_mysql);
+			Statement stmt_mysql = conn_mysql.createStatement();
+			
+			String A = "insert into userinfo(name,telno,address,email,relation) ";
+			String B = "values(?,?,?,?,?)"; //---쪼 위에 prepared Statement가 해결해줄것
+			
+			ps=conn_mysql.prepareStatement(A+B);
+			ps.setString(1,tfName.getText().trim());
+			ps.setString(2,tfTel.getText().trim());
+			ps.setString(3,tfAddress.getText().trim());
+			ps.setString(4,tfEmail.getText().trim());
+			ps.setString(5,tfRelation.getText().trim());
+			//젤 처음에 있는 tfName을 여기다 넣어줘라~
+			ps.executeUpdate();
+			
+			conn_mysql.close();
+			
+			JOptionPane.showMessageDialog(null, tfName.getText()+"님의 정보가 입력되었습니다 ");
+			
+		}catch(Exception e){
+			JOptionPane.showMessageDialog(null, "오류가 발생했습니다. 연락주세요! ");
+			e.printStackTrace();
+		}
+			ps.setString(3,tfAddress.getText().trim());
+			ps.setString(4,tfEmail.getText().trim());
+			ps.setString(5,tfRelation.getText().trim());
+			//젤 처음에 있는 tfName을 여기다 넣어줘라~
+			ps.executeUpdate();
+			
+			conn_mysql.close();
+			
+			JOptionPane.showMessageDialog(null, tfName.getText()+"님의 정보가 입력되었습니다 ");
+			
+		}catch(Exception e){
+			JOptionPane.showMessageDialog(null, "오류가 발생했습니다. 연락주세요! ");
+			e.printStackTrace();
+		}
+	
+
+```
+
+
+
+
+
 ```
 
 package com.javalec.base;
